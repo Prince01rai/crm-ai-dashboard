@@ -69,7 +69,7 @@ st.subheader("Revenue Forecast")
 # Create monthly revenue from actual contracts
 df["monthly_revenue"] = df["contract_value"] / 12
 
-# Simulate month-wise aggregation
+
 monthly_data = df.groupby("customer_tenure")["monthly_revenue"].sum().reset_index()
 
 monthly_data = monthly_data.sort_values("customer_tenure")
@@ -246,7 +246,7 @@ customer_tenure = st.number_input(
     max_value=120
 )
 
-# Encode input values
+
 industry_encoded = industry_encoder.transform([industry])[0]
 lead_source_encoded = lead_source_encoder.transform([lead_source])[0]
 
