@@ -12,7 +12,6 @@ df = pd.read_csv("data/crm_dataset.csv")
 print("Dataset Loaded Successfully")
 print(df.head())
 
-# Encode categorical columns
 industry_encoder = LabelEncoder()
 lead_source_encoder = LabelEncoder()
 plan_encoder = LabelEncoder()
@@ -35,7 +34,7 @@ X = df[
     ]
 ]
 
-# Target column
+
 y = df["converted"]
 
 # Split dataset
